@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:campfire",
+    "minecraft:soul_campfire",
+    "minecraft:torch",
+    "minecraft:wall_torch",
+    "minecraft:magma_block",
+    "minecraft:lava"
+  ]
+}

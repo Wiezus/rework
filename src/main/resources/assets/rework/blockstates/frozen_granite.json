@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "rework:block/frozen_granite",
+        "y": 0
+      },
+      {
+        "model": "rework:block/frozen_granite",
+        "y": 90
+      },
+      {
+        "model": "rework:block/frozen_granite",
+        "y": 180
+      },
+      {
+        "model": "rework:block/frozen_granite",
+        "y": 270
+      }
+    ]
+  }
+}

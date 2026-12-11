@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "rework:block/frozen_stripped_mangrove_log"
+    },
+    "axis=z": {
+      "model": "rework:block/frozen_stripped_mangrove_log",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "rework:block/frozen_stripped_mangrove_log",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

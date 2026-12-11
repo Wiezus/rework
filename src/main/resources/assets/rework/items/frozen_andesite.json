@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rework:block/frozen_andesite",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13361151
+      }
+    ]
+  }
+}

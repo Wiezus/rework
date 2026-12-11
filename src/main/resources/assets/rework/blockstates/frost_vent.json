@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "mode=chilling": {
+      "model": "rework:block/frost_vent_chilling"
+    },
+    "mode=dormant": {
+      "model": "rework:block/frost_vent_dormant"
+    }
+  }
+}

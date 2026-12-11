@@ -1,0 +1,430 @@
+{
+  "multipart": [
+    {
+      "when": {
+        "down": "1"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_1_r0"
+        },
+        {
+          "model": "rework:block/frost_crust_1_r90"
+        },
+        {
+          "model": "rework:block/frost_crust_1_r180"
+        },
+        {
+          "model": "rework:block/frost_crust_1_r270"
+        }
+      ]
+    },
+    {
+      "when": {
+        "down": "2"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_2_r0"
+        },
+        {
+          "model": "rework:block/frost_crust_2_r90"
+        },
+        {
+          "model": "rework:block/frost_crust_2_r180"
+        },
+        {
+          "model": "rework:block/frost_crust_2_r270"
+        }
+      ]
+    },
+    {
+      "when": {
+        "down": "3"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_3_r0"
+        },
+        {
+          "model": "rework:block/frost_crust_3_r90"
+        },
+        {
+          "model": "rework:block/frost_crust_3_r180"
+        },
+        {
+          "model": "rework:block/frost_crust_3_r270"
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "1"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_1_r0",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_1_r90",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_1_r180",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_1_r270",
+          "x": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "2"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_2_r0",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_2_r90",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_2_r180",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_2_r270",
+          "x": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "up": "3"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_3_r0",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_3_r90",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_3_r180",
+          "x": 180
+        },
+        {
+          "model": "rework:block/frost_crust_3_r270",
+          "x": 180
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "1"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_1_r0",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_1_r90",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_1_r180",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_1_r270",
+          "x": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "2"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_2_r0",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_2_r90",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_2_r180",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_2_r270",
+          "x": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "north": "3"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_3_r0",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_3_r90",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_3_r180",
+          "x": 270
+        },
+        {
+          "model": "rework:block/frost_crust_3_r270",
+          "x": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "1"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_1_r0",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_1_r90",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_1_r180",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_1_r270",
+          "x": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "2"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_2_r0",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_2_r90",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_2_r180",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_2_r270",
+          "x": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "south": "3"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_3_r0",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_3_r90",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_3_r180",
+          "x": 90
+        },
+        {
+          "model": "rework:block/frost_crust_3_r270",
+          "x": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "1"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_1_r0",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_1_r90",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_1_r180",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_1_r270",
+          "x": 90,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "2"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_2_r0",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_2_r90",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_2_r180",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_2_r270",
+          "x": 90,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "west": "3"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_3_r0",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_3_r90",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_3_r180",
+          "x": 90,
+          "y": 90
+        },
+        {
+          "model": "rework:block/frost_crust_3_r270",
+          "x": 90,
+          "y": 90
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "1"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_1_r0",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_1_r90",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_1_r180",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_1_r270",
+          "x": 90,
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "2"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_2_r0",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_2_r90",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_2_r180",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_2_r270",
+          "x": 90,
+          "y": 270
+        }
+      ]
+    },
+    {
+      "when": {
+        "east": "3"
+      },
+      "apply": [
+        {
+          "model": "rework:block/frost_crust_3_r0",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_3_r90",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_3_r180",
+          "x": 90,
+          "y": 270
+        },
+        {
+          "model": "rework:block/frost_crust_3_r270",
+          "x": 90,
+          "y": 270
+        }
+      ]
+    }
+  ]
+}

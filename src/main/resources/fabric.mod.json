@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "rework",
+  "version": "${version}",
+  "name": "Deep Freeze Rework",
+  "description": "Frost vents, frost crust and frosted stone for the Ice Caves.",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.rework.ReworkFabric"],
+    "client": ["com.example.rework.client.ReworkClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "feature": "rework:frost_vent_block",
+  "placement": [
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": -1,
+      "z": 0
+    }
+  ]
+}

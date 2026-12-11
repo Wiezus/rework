@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rework:block/frozen_bricks",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13361151
+      }
+    ]
+  }
+}

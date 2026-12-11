@@ -1,0 +1,26 @@
+{
+  "values": [
+    "rework:frost_vent",
+    "rework:frozen_stone",
+    "rework:frozen_smooth_stone",
+    "rework:frozen_granite",
+    "rework:frozen_diorite",
+    "rework:frozen_andesite",
+    "rework:frozen_tuff",
+    "rework:frozen_calcite",
+    "rework:frozen_cobblestone",
+    "rework:frozen_mossy_cobblestone",
+    "rework:frozen_cobbled_deepslate",
+    "rework:frozen_polished_deepslate",
+    "rework:frozen_stone_bricks",
+    "rework:frozen_mossy_stone_bricks",
+    "rework:frozen_cracked_stone_bricks",
+    "rework:frozen_chiseled_stone_bricks",
+    "rework:frozen_deepslate_bricks",
+    "rework:frozen_deepslate_tiles",
+    "rework:frozen_bricks",
+    "rework:frozen_sandstone",
+    "rework:frozen_deepslate",
+    "rework:frozen_blackstone"
+  ]
+}

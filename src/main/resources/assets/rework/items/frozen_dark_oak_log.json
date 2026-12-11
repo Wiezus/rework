@@ -1,0 +1,12 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "rework:block/frozen_dark_oak_log",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 13361151
+      }
+    ]
+  }
+}

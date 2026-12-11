@@ -1,0 +1,8 @@
+{
+  "textures": {
+    "top": "rework:block/frost_vent_top_dormant",
+    "bottom": "rework:block/frost_vent_side_dormant",
+    "side": "rework:block/frost_vent_side_dormant"
+  },
+  "parent": "minecraft:block/cube_bottom_top"
+}

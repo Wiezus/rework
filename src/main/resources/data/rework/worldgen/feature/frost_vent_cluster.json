@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:overlay",
+  "features": [
+    "rework:frost_vent_clearing",
+    "rework:frost_vent_floor"
+  ]
+}

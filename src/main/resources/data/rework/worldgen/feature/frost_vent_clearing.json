@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:ore",
+  "size": 24,
+  "discard_chance_on_air_exposure": 0.0,
+  "targets": [
+    {
+      "target": {
+        "predicate_type": "minecraft:tag_match",
+        "tag": "rework:vent_clearable"
+      },
+      "state": {
+        "id": "minecraft:cave_air"
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "feature": "rework:frost_vent_clearing",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": {
+        "type": "minecraft:uniform",
+        "min_inclusive": 2,
+        "max_inclusive": 3
+      }
+    },
+    {
+      "type": "minecraft:offset",
+      "x": 0,
+      "y": 5,
+      "z": 0
+    }
+  ]
+}
